@@ -5,7 +5,7 @@
  * Description:     Java recreation of Wordle
  */
 
-package wordle_clone;
+package wordleclone;
 
 import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
